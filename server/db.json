@@ -1,0 +1,121 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "iPhone 15",
+      "price": 59999,
+      "category": "Smartphones",
+      "brand": "Apple",
+      "thumbnail": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6525/6525381_sd.jpg",
+      "description": "Apple iPhone 15 with advanced camera and powerful performance.",
+      "reviews": [
+        {
+          "reviewerName": "Anna",
+          "rating": 5,
+          "comment": "Excellent camera and performance."
+        },
+        {
+          "reviewerName": "John",
+          "rating": 4,
+          "comment": "Good phone with premium design."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Samsung Galaxy S24",
+      "price": 49999,
+      "category": "Smartphones",
+      "brand": "Samsung",
+      "thumbnail": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6570/6570299_sd.jpg",
+      "description": "Samsung Galaxy smartphone with excellent display and camera.",
+      "reviews": [
+        {
+          "reviewerName": "Alex",
+          "rating": 5,
+          "comment": "Amazing display and camera."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "MacBook Pro",
+      "price": 149999,
+      "category": "Laptops",
+      "brand": "Apple",
+      "thumbnail": "https://wallpapers.com/images/hd/macbook-pro-png-dlb-vro8oa5m2ylb51tg.png",
+      "description": "Apple MacBook Pro designed for productivity and performance.",
+      "reviews": [
+        {
+          "reviewerName": "David",
+          "rating": 5,
+          "comment": "Very fast and smooth laptop."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Dell XPS 15",
+      "price": 119999,
+      "category": "Laptops",
+      "brand": "Dell",
+      "thumbnail": "https://i5.walmartimages.com/asr/c676d0ca-fbe4-42f1-95ff-ddac4471b480_1.a040995612a3066615f84607a8305d45.jpeg",
+      "description": "Dell laptop with premium design and powerful features.",
+      "reviews": [
+        {
+          "reviewerName": "Sarah",
+          "rating": 4,
+          "comment": "Good performance and build quality."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Sony WH-1000XM5",
+      "price": 24999,
+      "category": "Accessories",
+      "brand": "Sony",
+      "thumbnail": "https://png.pngtree.com/png-clipart/20240428/original/pngtree-isolated-of-sony-wh-1000xm5-wireless-headphones-front-view-featuring-a-png-image_14964838.png",
+      "description": "Wireless headphones with noise cancellation.",
+      "reviews": [
+        {
+          "reviewerName": "Michael",
+          "rating": 5,
+          "comment": "Excellent sound quality."
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Apple AirPods Pro",
+      "price": 19999,
+      "category": "Accessories",
+      "brand": "Apple",
+      "thumbnail": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/MTJV3?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1694014871985",
+      "description": "Wireless earbuds with active noise cancellation.",
+      "reviews": [
+        {
+          "reviewerName": "Emma",
+          "rating": 5,
+          "comment": "Great sound and comfortable fit."
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Samsung Galaxy Watch",
+      "price": 15999,
+      "category": "Accessories",
+      "brand": "Samsung",
+      "thumbnail": "https://m.media-amazon.com/images/I/71E8iEWXY9L.jpg",
+      "description": "Smartwatch with fitness tracking and smart notifications.",
+      "reviews": [
+        {
+          "reviewerName": "Sam",
+          "rating": 4,
+          "comment": "Useful fitness tracking features."
+        }
+      ]
+    }
+  ]
+}
