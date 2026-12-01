@@ -111,7 +111,7 @@ function Products({home}) {
       <Card.Img style={{height:'200px',width:'100%',objectFit:'contain'}} variant="top" src={product?.thumbnail}  />
       <Card.Body className='text-center d-flex flex-column  '>
         <Card.Title>{product?.title}</Card.Title>
-        <Link to={`/products/${product?.id}`} className='btn btn-primary mt-auto w-50 mx-auto'>View More</Link>
+        <Link to={`/products/${product?.id}`} className='btn btn-primary mt-auto  mx-auto'>View More</Link>
        </Card.Body>
       </Card>
 
