@@ -104,7 +104,7 @@ function Products({home}) {
            productsShow.length>0 ?
            visibleProductArray.map(product=>(
 
-             <div key={product?.id} className="col-3 mb-4 d-flex">
+             <div key={product?.id} className="col-6 col-md-4 col-lg-3 mb-4 d-flex">
 
             {/*cards */}
       <Card className='shadow p-2 w-100 h-100' >
